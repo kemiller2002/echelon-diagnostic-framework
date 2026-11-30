@@ -80,3 +80,41 @@ jobs:
           name: browser-evidence
           path: artifacts/browser
           if-no-files-found: warn
+
+  # visual-engineering/UI-LAYOUT-INTERACTION@1.0.0 conformance (issue #32).
+  # Blocking: any failing test, failing evidence item or schema-invalid
+  # evidence fails the job.
+  ui-conformance:
+    # Pinned: Playwright 1.56.1 cannot install Chromium on ubuntu-latest (26.04).
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: tests/ui-conformance
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: tests/ui-conformance/package-lock.json
+      - name: Install pinned Forma presentation assets
+        uses: kemiller2002/forma/actions/install-presentation@v0.13.0
+        with:
+          lock: forma.lock
+      - name: Install the conformance suite
+        run: npm ci
+      - name: Install Chromium for Playwright
+        run: npx playwright install --with-deps chromium
+      - name: Run UI conformance
+        env:
+          UI_CONFORMANCE_REVISION: ${{ github.event.pull_request.head.sha || github.sha }}
+        run: npm run ui:conformance
+      - name: Upload evidence, results and traces
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ui-conformance
+          path: artifacts/ui-conformance/
+          if-no-files-found: warn
+          retention-days: 30

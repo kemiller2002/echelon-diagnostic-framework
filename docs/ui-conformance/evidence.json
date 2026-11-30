@@ -1,0 +1,809 @@
+{
+  "standardVersion": "1.0.0",
+  "repository": "kemiller2002/echelon-diagnostic-framework",
+  "revision": "770a259b6b6aae7e12ef906683dd1095807deeb4",
+  "classification": "site-ui",
+  "surfaces": [
+    {
+      "id": "chrome",
+      "path": "/* (shared header and footer on every page)",
+      "kind": "catalog",
+      "status": "pass",
+      "viewportWidths": [
+        320,
+        390,
+        768,
+        1280
+      ],
+      "alignmentGroups": [],
+      "actions": [
+        {
+          "id": "skip-link",
+          "control": {
+            "role": "link",
+            "name": "Skip to main content"
+          },
+          "intent": "Move to #main-content",
+          "expectedOutcome": "URL hash becomes #main-content and the target is in view",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > chrome: skip-link (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > chrome: skip-link (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > / link destinations > chrome/skip-link is valid (tests/ui-conformance/conformance.spec.mjs:140)",
+            "passed: chromium > conformance.spec.mjs > /learn.html link destinations > chrome/skip-link is valid (tests/ui-conformance/conformance.spec.mjs:140)",
+            "passed: chromium > conformance.spec.mjs > /examples.html link destinations > chrome/skip-link is valid (tests/ui-conformance/conformance.spec.mjs:140)",
+            "passed: chromium > conformance.spec.mjs > /evidence.html link destinations > chrome/skip-link is valid (tests/ui-conformance/conformance.spec.mjs:140)",
+            "passed: chromium > conformance.spec.mjs > /start.html link destinations > chrome/skip-link is valid (tests/ui-conformance/conformance.spec.mjs:140)"
+          ]
+        },
+        {
+          "id": "brand-home",
+          "control": {
+            "role": "link",
+            "name": "Echelon Diagnostic Framework"
+          },
+          "intent": "Navigate to /",
+          "expectedOutcome": "URL becomes / and the destination's level-one heading is shown",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > chrome: brand-home (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > chrome: brand-home (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > / link destinations > chrome/brand-home is valid (tests/ui-conformance/conformance.spec.mjs:140)",
+            "passed: chromium > conformance.spec.mjs > /learn.html link destinations > chrome/brand-home is valid (tests/ui-conformance/conformance.spec.mjs:140)",
+            "passed: chromium > conformance.spec.mjs > /examples.html link destinations > chrome/brand-home is valid (tests/ui-conformance/conformance.spec.mjs:140)",
+            "passed: chromium > conformance.spec.mjs > /evidence.html link destinations > chrome/brand-home is valid (tests/ui-conformance/conformance.spec.mjs:140)",
+            "passed: chromium > conformance.spec.mjs > /start.html link destinations > chrome/brand-home is valid (tests/ui-conformance/conformance.spec.mjs:140)"
+          ]
+        },
+        {
+          "id": "nav-home",
+          "control": {
+            "role": "link",
+            "name": "Home"
+          },
+          "intent": "Navigate to /",
+          "expectedOutcome": "URL becomes / and the destination's level-one heading is shown",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > chrome: nav-home (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > chrome: nav-home (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > / link destinations > chrome/nav-home is valid (tests/ui-conformance/conformance.spec.mjs:140)",
+            "passed: chromium > conformance.spec.mjs > /learn.html link destinations > chrome/nav-home is valid (tests/ui-conformance/conformance.spec.mjs:140)",
+            "passed: chromium > conformance.spec.mjs > /examples.html link destinations > chrome/nav-home is valid (tests/ui-conformance/conformance.spec.mjs:140)",
+            "passed: chromium > conformance.spec.mjs > /evidence.html link destinations > chrome/nav-home is valid (tests/ui-conformance/conformance.spec.mjs:140)",
+            "passed: chromium > conformance.spec.mjs > /start.html link destinations > chrome/nav-home is valid (tests/ui-conformance/conformance.spec.mjs:140)"
+          ]
+        },
+        {
+          "id": "nav-learn",
+          "control": {
+            "role": "link",
+            "name": "Learn"
+          },
+          "intent": "Navigate to /learn.html",
+          "expectedOutcome": "URL becomes /learn.html and the destination's level-one heading is shown",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > chrome: nav-learn (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > chrome: nav-learn (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > / link destinations > chrome/nav-learn is valid (tests/ui-conformance/conformance.spec.mjs:140)",
+            "passed: chromium > conformance.spec.mjs > /learn.html link destinations > chrome/nav-learn is valid (tests/ui-conformance/conformance.spec.mjs:140)",
+            "passed: chromium > conformance.spec.mjs > /examples.html link destinations > chrome/nav-learn is valid (tests/ui-conformance/conformance.spec.mjs:140)",
+            "passed: chromium > conformance.spec.mjs > /evidence.html link destinations > chrome/nav-learn is valid (tests/ui-conformance/conformance.spec.mjs:140)",
+            "passed: chromium > conformance.spec.mjs > /start.html link destinations > chrome/nav-learn is valid (tests/ui-conformance/conformance.spec.mjs:140)"
+          ]
+        },
+        {
+          "id": "nav-examples",
+          "control": {
+            "role": "link",
+            "name": "Examples"
+          },
+          "intent": "Navigate to /examples.html",
+          "expectedOutcome": "URL becomes /examples.html and the destination's level-one heading is shown",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > chrome: nav-examples (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > chrome: nav-examples (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > / link destinations > chrome/nav-examples is valid (tests/ui-conformance/conformance.spec.mjs:140)",
+            "passed: chromium > conformance.spec.mjs > /learn.html link destinations > chrome/nav-examples is valid (tests/ui-conformance/conformance.spec.mjs:140)",
+            "passed: chromium > conformance.spec.mjs > /examples.html link destinations > chrome/nav-examples is valid (tests/ui-conformance/conformance.spec.mjs:140)",
+            "passed: chromium > conformance.spec.mjs > /evidence.html link destinations > chrome/nav-examples is valid (tests/ui-conformance/conformance.spec.mjs:140)",
+            "passed: chromium > conformance.spec.mjs > /start.html link destinations > chrome/nav-examples is valid (tests/ui-conformance/conformance.spec.mjs:140)"
+          ]
+        },
+        {
+          "id": "nav-evidence",
+          "control": {
+            "role": "link",
+            "name": "Evidence"
+          },
+          "intent": "Navigate to /evidence.html",
+          "expectedOutcome": "URL becomes /evidence.html and the destination's level-one heading is shown",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > chrome: nav-evidence (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > chrome: nav-evidence (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > / link destinations > chrome/nav-evidence is valid (tests/ui-conformance/conformance.spec.mjs:140)",
+            "passed: chromium > conformance.spec.mjs > /learn.html link destinations > chrome/nav-evidence is valid (tests/ui-conformance/conformance.spec.mjs:140)",
+            "passed: chromium > conformance.spec.mjs > /examples.html link destinations > chrome/nav-evidence is valid (tests/ui-conformance/conformance.spec.mjs:140)",
+            "passed: chromium > conformance.spec.mjs > /evidence.html link destinations > chrome/nav-evidence is valid (tests/ui-conformance/conformance.spec.mjs:140)",
+            "passed: chromium > conformance.spec.mjs > /start.html link destinations > chrome/nav-evidence is valid (tests/ui-conformance/conformance.spec.mjs:140)"
+          ]
+        },
+        {
+          "id": "nav-start",
+          "control": {
+            "role": "link",
+            "name": "Start a diagnosis"
+          },
+          "intent": "Navigate to /start.html",
+          "expectedOutcome": "URL becomes /start.html and the destination's level-one heading is shown",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > chrome: nav-start (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > chrome: nav-start (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > / link destinations > chrome/nav-start is valid (tests/ui-conformance/conformance.spec.mjs:140)",
+            "passed: chromium > conformance.spec.mjs > /learn.html link destinations > chrome/nav-start is valid (tests/ui-conformance/conformance.spec.mjs:140)",
+            "passed: chromium > conformance.spec.mjs > /examples.html link destinations > chrome/nav-start is valid (tests/ui-conformance/conformance.spec.mjs:140)",
+            "passed: chromium > conformance.spec.mjs > /evidence.html link destinations > chrome/nav-start is valid (tests/ui-conformance/conformance.spec.mjs:140)",
+            "passed: chromium > conformance.spec.mjs > /start.html link destinations > chrome/nav-start is valid (tests/ui-conformance/conformance.spec.mjs:140)"
+          ]
+        },
+        {
+          "id": "footer-home",
+          "control": {
+            "role": "link",
+            "name": "Home"
+          },
+          "intent": "Navigate to /",
+          "expectedOutcome": "URL becomes / and the destination's level-one heading is shown",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > chrome: footer-home (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > chrome: footer-home (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > / link destinations > chrome/footer-home is valid (tests/ui-conformance/conformance.spec.mjs:140)",
+            "passed: chromium > conformance.spec.mjs > /learn.html link destinations > chrome/footer-home is valid (tests/ui-conformance/conformance.spec.mjs:140)",
+            "passed: chromium > conformance.spec.mjs > /examples.html link destinations > chrome/footer-home is valid (tests/ui-conformance/conformance.spec.mjs:140)",
+            "passed: chromium > conformance.spec.mjs > /evidence.html link destinations > chrome/footer-home is valid (tests/ui-conformance/conformance.spec.mjs:140)",
+            "passed: chromium > conformance.spec.mjs > /start.html link destinations > chrome/footer-home is valid (tests/ui-conformance/conformance.spec.mjs:140)"
+          ]
+        },
+        {
+          "id": "footer-learn",
+          "control": {
+            "role": "link",
+            "name": "Learn"
+          },
+          "intent": "Navigate to /learn.html",
+          "expectedOutcome": "URL becomes /learn.html and the destination's level-one heading is shown",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > chrome: footer-learn (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > chrome: footer-learn (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > / link destinations > chrome/footer-learn is valid (tests/ui-conformance/conformance.spec.mjs:140)",
+            "passed: chromium > conformance.spec.mjs > /learn.html link destinations > chrome/footer-learn is valid (tests/ui-conformance/conformance.spec.mjs:140)",
+            "passed: chromium > conformance.spec.mjs > /examples.html link destinations > chrome/footer-learn is valid (tests/ui-conformance/conformance.spec.mjs:140)",
+            "passed: chromium > conformance.spec.mjs > /evidence.html link destinations > chrome/footer-learn is valid (tests/ui-conformance/conformance.spec.mjs:140)",
+            "passed: chromium > conformance.spec.mjs > /start.html link destinations > chrome/footer-learn is valid (tests/ui-conformance/conformance.spec.mjs:140)"
+          ]
+        },
+        {
+          "id": "footer-examples",
+          "control": {
+            "role": "link",
+            "name": "Examples"
+          },
+          "intent": "Navigate to /examples.html",
+          "expectedOutcome": "URL becomes /examples.html and the destination's level-one heading is shown",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > chrome: footer-examples (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > chrome: footer-examples (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > / link destinations > chrome/footer-examples is valid (tests/ui-conformance/conformance.spec.mjs:140)",
+            "passed: chromium > conformance.spec.mjs > /learn.html link destinations > chrome/footer-examples is valid (tests/ui-conformance/conformance.spec.mjs:140)",
+            "passed: chromium > conformance.spec.mjs > /examples.html link destinations > chrome/footer-examples is valid (tests/ui-conformance/conformance.spec.mjs:140)",
+            "passed: chromium > conformance.spec.mjs > /evidence.html link destinations > chrome/footer-examples is valid (tests/ui-conformance/conformance.spec.mjs:140)",
+            "passed: chromium > conformance.spec.mjs > /start.html link destinations > chrome/footer-examples is valid (tests/ui-conformance/conformance.spec.mjs:140)"
+          ]
+        },
+        {
+          "id": "footer-evidence",
+          "control": {
+            "role": "link",
+            "name": "Evidence"
+          },
+          "intent": "Navigate to /evidence.html",
+          "expectedOutcome": "URL becomes /evidence.html and the destination's level-one heading is shown",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > chrome: footer-evidence (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > chrome: footer-evidence (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > / link destinations > chrome/footer-evidence is valid (tests/ui-conformance/conformance.spec.mjs:140)",
+            "passed: chromium > conformance.spec.mjs > /learn.html link destinations > chrome/footer-evidence is valid (tests/ui-conformance/conformance.spec.mjs:140)",
+            "passed: chromium > conformance.spec.mjs > /examples.html link destinations > chrome/footer-evidence is valid (tests/ui-conformance/conformance.spec.mjs:140)",
+            "passed: chromium > conformance.spec.mjs > /evidence.html link destinations > chrome/footer-evidence is valid (tests/ui-conformance/conformance.spec.mjs:140)",
+            "passed: chromium > conformance.spec.mjs > /start.html link destinations > chrome/footer-evidence is valid (tests/ui-conformance/conformance.spec.mjs:140)"
+          ]
+        },
+        {
+          "id": "footer-start",
+          "control": {
+            "role": "link",
+            "name": "Start"
+          },
+          "intent": "Navigate to /start.html",
+          "expectedOutcome": "URL becomes /start.html and the destination's level-one heading is shown",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > chrome: footer-start (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > chrome: footer-start (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > / link destinations > chrome/footer-start is valid (tests/ui-conformance/conformance.spec.mjs:140)",
+            "passed: chromium > conformance.spec.mjs > /learn.html link destinations > chrome/footer-start is valid (tests/ui-conformance/conformance.spec.mjs:140)",
+            "passed: chromium > conformance.spec.mjs > /examples.html link destinations > chrome/footer-start is valid (tests/ui-conformance/conformance.spec.mjs:140)",
+            "passed: chromium > conformance.spec.mjs > /evidence.html link destinations > chrome/footer-start is valid (tests/ui-conformance/conformance.spec.mjs:140)",
+            "passed: chromium > conformance.spec.mjs > /start.html link destinations > chrome/footer-start is valid (tests/ui-conformance/conformance.spec.mjs:140)"
+          ]
+        },
+        {
+          "id": "footer-source",
+          "control": {
+            "role": "link",
+            "name": "Source on GitHub"
+          },
+          "intent": "Open https://github.com/kemiller2002/echelon-diagnostic-framework",
+          "expectedOutcome": "The browser navigates to https://github.com/kemiller2002/echelon-diagnostic-framework",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > chrome: footer-source (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > chrome: footer-source (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > / link destinations > chrome/footer-source is valid (tests/ui-conformance/conformance.spec.mjs:140)",
+            "passed: chromium > conformance.spec.mjs > /learn.html link destinations > chrome/footer-source is valid (tests/ui-conformance/conformance.spec.mjs:140)",
+            "passed: chromium > conformance.spec.mjs > /examples.html link destinations > chrome/footer-source is valid (tests/ui-conformance/conformance.spec.mjs:140)",
+            "passed: chromium > conformance.spec.mjs > /evidence.html link destinations > chrome/footer-source is valid (tests/ui-conformance/conformance.spec.mjs:140)",
+            "passed: chromium > conformance.spec.mjs > /start.html link destinations > chrome/footer-source is valid (tests/ui-conformance/conformance.spec.mjs:140)"
+          ]
+        }
+      ],
+      "evidence": [
+        "passed: chromium > conformance.spec.mjs > at 320px > / renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 320px > /learn.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 320px > /examples.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 320px > /evidence.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 320px > /start.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 390px > / renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 390px > /learn.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 390px > /examples.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 390px > /evidence.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 390px > /start.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 768px > / renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 768px > /learn.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 768px > /examples.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 768px > /evidence.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 768px > /start.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 1280px > / renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 1280px > /learn.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 1280px > /examples.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 1280px > /evidence.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 1280px > /start.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > every declared action on / is reachable by keyboard (tests/ui-conformance/conformance.spec.mjs:196)",
+        "passed: chromium > conformance.spec.mjs > every declared action on /learn.html is reachable by keyboard (tests/ui-conformance/conformance.spec.mjs:196)",
+        "passed: chromium > conformance.spec.mjs > every declared action on /examples.html is reachable by keyboard (tests/ui-conformance/conformance.spec.mjs:196)",
+        "passed: chromium > conformance.spec.mjs > every declared action on /evidence.html is reachable by keyboard (tests/ui-conformance/conformance.spec.mjs:196)",
+        "passed: chromium > conformance.spec.mjs > the skip link is the first Tab stop (tests/ui-conformance/conformance.spec.mjs:206)",
+        "passed: chromium > conformance.spec.mjs > every declared action on /start.html is reachable by keyboard (tests/ui-conformance/conformance.spec.mjs:196)"
+      ],
+      "unknownScope": [
+        "Translated and right-to-left text are not exercised (the site ships English only).",
+        "Long labels beyond the shipped content are not injected here; the F# suite in tests/browser injects long URLs, identifiers and labels at 320, 375 and 1280px.",
+        "Browser page zoom is approximated by the contract widths plus a 200% default text size; WebKit and Firefox are not exercised.",
+        "External destinations (github.com) are observed by the URL the browser navigates to, answered locally; their live availability is not checked. blob/main links are checked against files on the tested revision."
+      ]
+    },
+    {
+      "id": "home",
+      "path": "/",
+      "kind": "catalog",
+      "status": "pass",
+      "viewportWidths": [
+        320,
+        390,
+        768,
+        1280
+      ],
+      "alignmentGroups": [
+        {
+          "id": "home-hero-actions-row",
+          "relation": "top-edge",
+          "toleranceCssPx": 1,
+          "targets": [
+            {
+              "role": "link",
+              "name": "Learn the framework"
+            },
+            {
+              "role": "link",
+              "name": "See it in practice"
+            }
+          ],
+          "rationale": "ULI-L10: The hero's primary and secondary actions share one row and align at their top edges (declared at 390, 768, 1280px)",
+          "evidence": [
+            "status: pass",
+            "passed: chromium > conformance.spec.mjs > home group home-hero-actions-row at 390px > peers align at the top edge (tests/ui-conformance/conformance.spec.mjs:112)",
+            "passed: chromium > conformance.spec.mjs > home group home-hero-actions-row at 768px > peers align at the top edge (tests/ui-conformance/conformance.spec.mjs:112)",
+            "passed: chromium > conformance.spec.mjs > home group home-hero-actions-row at 1280px > peers align at the top edge (tests/ui-conformance/conformance.spec.mjs:112)"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "id": "home-learn",
+          "control": {
+            "role": "link",
+            "name": "Learn the framework"
+          },
+          "intent": "Navigate to /learn.html",
+          "expectedOutcome": "URL becomes /learn.html and the destination's level-one heading is shown",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > home: home-learn (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > home: home-learn (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > / link destinations > home/home-learn is valid (tests/ui-conformance/conformance.spec.mjs:140)"
+          ]
+        },
+        {
+          "id": "home-examples",
+          "control": {
+            "role": "link",
+            "name": "See it in practice"
+          },
+          "intent": "Navigate to /examples.html",
+          "expectedOutcome": "URL becomes /examples.html and the destination's level-one heading is shown",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > home: home-examples (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > home: home-examples (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > / link destinations > home/home-examples is valid (tests/ui-conformance/conformance.spec.mjs:140)"
+          ]
+        },
+        {
+          "id": "home-claims",
+          "control": {
+            "role": "link",
+            "name": "See the current claim registry"
+          },
+          "intent": "Navigate to /evidence.html",
+          "expectedOutcome": "URL becomes /evidence.html and the destination's level-one heading is shown",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > home: home-claims (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > home: home-claims (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > / link destinations > home/home-claims is valid (tests/ui-conformance/conformance.spec.mjs:140)"
+          ]
+        },
+        {
+          "id": "home-start",
+          "control": {
+            "role": "link",
+            "name": "Build your first diagnosis"
+          },
+          "intent": "Navigate to /start.html",
+          "expectedOutcome": "URL becomes /start.html and the destination's level-one heading is shown",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > home: home-start (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > home: home-start (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > / link destinations > home/home-start is valid (tests/ui-conformance/conformance.spec.mjs:140)"
+          ]
+        }
+      ],
+      "evidence": [
+        "passed: chromium > conformance.spec.mjs > at 320px > / renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 320px > / renders only declared actions (tests/ui-conformance/conformance.spec.mjs:66)",
+        "passed: chromium > conformance.spec.mjs > at 320px with 200% text > / reflows without overflow (tests/ui-conformance/conformance.spec.mjs:82)",
+        "passed: chromium > conformance.spec.mjs > at 390px > / renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 390px > / renders only declared actions (tests/ui-conformance/conformance.spec.mjs:66)",
+        "passed: chromium > conformance.spec.mjs > at 390px with 200% text > / reflows without overflow (tests/ui-conformance/conformance.spec.mjs:82)",
+        "passed: chromium > conformance.spec.mjs > at 768px > / renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 768px > / renders only declared actions (tests/ui-conformance/conformance.spec.mjs:66)",
+        "passed: chromium > conformance.spec.mjs > at 768px with 200% text > / reflows without overflow (tests/ui-conformance/conformance.spec.mjs:82)",
+        "passed: chromium > conformance.spec.mjs > at 1280px > / renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 1280px > / renders only declared actions (tests/ui-conformance/conformance.spec.mjs:66)",
+        "passed: chromium > conformance.spec.mjs > at 1280px with 200% text > / reflows without overflow (tests/ui-conformance/conformance.spec.mjs:82)",
+        "passed: chromium > conformance.spec.mjs > / has exactly one level-one heading (tests/ui-conformance/conformance.spec.mjs:97)",
+        "passed: chromium > conformance.spec.mjs > every declared action on / is reachable by keyboard (tests/ui-conformance/conformance.spec.mjs:196)",
+        "alignment group home-hero-actions-stack (left-edge; not expressible in the schema 1.0.0 relation enum) status pass: ULI-L10: Where the hero actions wrap, they stack on a shared left edge in the same order (declared at 320px); peers link \"Learn the framework\", link \"See it in practice\"; 1 measurement(s): passed: chromium > conformance.spec.mjs > home group home-hero-actions-stack at 320px > peers align at the left edge (tests/ui-conformance/conformance.spec.mjs:112)"
+      ],
+      "unknownScope": [
+        "Translated and right-to-left text are not exercised (the site ships English only).",
+        "Long labels beyond the shipped content are not injected here; the F# suite in tests/browser injects long URLs, identifiers and labels at 320, 375 and 1280px.",
+        "Browser page zoom is approximated by the contract widths plus a 200% default text size; WebKit and Firefox are not exercised.",
+        "External destinations (github.com) are observed by the URL the browser navigates to, answered locally; their live availability is not checked. blob/main links are checked against files on the tested revision."
+      ]
+    },
+    {
+      "id": "learn",
+      "path": "/learn.html",
+      "kind": "catalog",
+      "status": "pass",
+      "viewportWidths": [
+        320,
+        390,
+        768,
+        1280
+      ],
+      "alignmentGroups": [
+        {
+          "id": "learn-hero-actions-row",
+          "relation": "top-edge",
+          "toleranceCssPx": 1,
+          "targets": [
+            {
+              "role": "link",
+              "name": "Begin lesson 01"
+            },
+            {
+              "role": "link",
+              "name": "Prefer examples?"
+            }
+          ],
+          "rationale": "ULI-L10: The hero's primary and secondary actions share one row and align at their top edges (declared at 390, 768, 1280px)",
+          "evidence": [
+            "status: pass",
+            "passed: chromium > conformance.spec.mjs > learn group learn-hero-actions-row at 390px > peers align at the top edge (tests/ui-conformance/conformance.spec.mjs:112)",
+            "passed: chromium > conformance.spec.mjs > learn group learn-hero-actions-row at 768px > peers align at the top edge (tests/ui-conformance/conformance.spec.mjs:112)",
+            "passed: chromium > conformance.spec.mjs > learn group learn-hero-actions-row at 1280px > peers align at the top edge (tests/ui-conformance/conformance.spec.mjs:112)"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "id": "learn-begin",
+          "control": {
+            "role": "link",
+            "name": "Begin lesson 01"
+          },
+          "intent": "Move to #lesson-1",
+          "expectedOutcome": "URL hash becomes #lesson-1 and the target is in view",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > learn: learn-begin (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > learn: learn-begin (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > /learn.html link destinations > learn/learn-begin is valid (tests/ui-conformance/conformance.spec.mjs:140)"
+          ]
+        },
+        {
+          "id": "learn-prefer-examples",
+          "control": {
+            "role": "link",
+            "name": "Prefer examples?"
+          },
+          "intent": "Navigate to /examples.html",
+          "expectedOutcome": "URL becomes /examples.html and the destination's level-one heading is shown",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > learn: learn-prefer-examples (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > learn: learn-prefer-examples (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > /learn.html link destinations > learn/learn-prefer-examples is valid (tests/ui-conformance/conformance.spec.mjs:140)"
+          ]
+        },
+        {
+          "id": "learn-map-1",
+          "control": {
+            "role": "link",
+            "name": "Three distinctions"
+          },
+          "intent": "Move to #lesson-1",
+          "expectedOutcome": "URL hash becomes #lesson-1 and the target is in view",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > learn: learn-map-1 (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > learn: learn-map-1 (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > /learn.html link destinations > learn/learn-map-1 is valid (tests/ui-conformance/conformance.spec.mjs:140)"
+          ]
+        },
+        {
+          "id": "learn-map-2",
+          "control": {
+            "role": "link",
+            "name": "Seven moves"
+          },
+          "intent": "Move to #lesson-2",
+          "expectedOutcome": "URL hash becomes #lesson-2 and the target is in view",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > learn: learn-map-2 (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > learn: learn-map-2 (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > /learn.html link destinations > learn/learn-map-2 is valid (tests/ui-conformance/conformance.spec.mjs:140)"
+          ]
+        },
+        {
+          "id": "learn-map-3",
+          "control": {
+            "role": "link",
+            "name": "Choosing depth"
+          },
+          "intent": "Move to #lesson-3",
+          "expectedOutcome": "URL hash becomes #lesson-3 and the target is in view",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > learn: learn-map-3 (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > learn: learn-map-3 (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > /learn.html link destinations > learn/learn-map-3 is valid (tests/ui-conformance/conformance.spec.mjs:140)"
+          ]
+        },
+        {
+          "id": "learn-map-4",
+          "control": {
+            "role": "link",
+            "name": "Knowing when to stop"
+          },
+          "intent": "Move to #lesson-4",
+          "expectedOutcome": "URL hash becomes #lesson-4 and the target is in view",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > learn: learn-map-4 (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > learn: learn-map-4 (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > /learn.html link destinations > learn/learn-map-4 is valid (tests/ui-conformance/conformance.spec.mjs:140)"
+          ]
+        },
+        {
+          "id": "learn-explore",
+          "control": {
+            "role": "link",
+            "name": "Explore examples"
+          },
+          "intent": "Navigate to /examples.html",
+          "expectedOutcome": "URL becomes /examples.html and the destination's level-one heading is shown",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > learn: learn-explore (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > learn: learn-explore (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > /learn.html link destinations > learn/learn-explore is valid (tests/ui-conformance/conformance.spec.mjs:140)"
+          ]
+        }
+      ],
+      "evidence": [
+        "passed: chromium > conformance.spec.mjs > at 320px > /learn.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 320px > /learn.html renders only declared actions (tests/ui-conformance/conformance.spec.mjs:66)",
+        "passed: chromium > conformance.spec.mjs > at 320px with 200% text > /learn.html reflows without overflow (tests/ui-conformance/conformance.spec.mjs:82)",
+        "passed: chromium > conformance.spec.mjs > at 390px > /learn.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 390px > /learn.html renders only declared actions (tests/ui-conformance/conformance.spec.mjs:66)",
+        "passed: chromium > conformance.spec.mjs > at 390px with 200% text > /learn.html reflows without overflow (tests/ui-conformance/conformance.spec.mjs:82)",
+        "passed: chromium > conformance.spec.mjs > at 768px > /learn.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 768px > /learn.html renders only declared actions (tests/ui-conformance/conformance.spec.mjs:66)",
+        "passed: chromium > conformance.spec.mjs > at 768px with 200% text > /learn.html reflows without overflow (tests/ui-conformance/conformance.spec.mjs:82)",
+        "passed: chromium > conformance.spec.mjs > at 1280px > /learn.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 1280px > /learn.html renders only declared actions (tests/ui-conformance/conformance.spec.mjs:66)",
+        "passed: chromium > conformance.spec.mjs > at 1280px with 200% text > /learn.html reflows without overflow (tests/ui-conformance/conformance.spec.mjs:82)",
+        "passed: chromium > conformance.spec.mjs > /learn.html has exactly one level-one heading (tests/ui-conformance/conformance.spec.mjs:97)",
+        "passed: chromium > conformance.spec.mjs > every declared action on /learn.html is reachable by keyboard (tests/ui-conformance/conformance.spec.mjs:196)",
+        "alignment group learn-hero-actions-stack (left-edge; not expressible in the schema 1.0.0 relation enum) status pass: ULI-L10: Where the hero actions wrap, they stack on a shared left edge in the same order (declared at 320px); peers link \"Begin lesson 01\", link \"Prefer examples?\"; 1 measurement(s): passed: chromium > conformance.spec.mjs > learn group learn-hero-actions-stack at 320px > peers align at the left edge (tests/ui-conformance/conformance.spec.mjs:112)"
+      ],
+      "unknownScope": [
+        "Translated and right-to-left text are not exercised (the site ships English only).",
+        "Long labels beyond the shipped content are not injected here; the F# suite in tests/browser injects long URLs, identifiers and labels at 320, 375 and 1280px.",
+        "Browser page zoom is approximated by the contract widths plus a 200% default text size; WebKit and Firefox are not exercised.",
+        "External destinations (github.com) are observed by the URL the browser navigates to, answered locally; their live availability is not checked. blob/main links are checked against files on the tested revision."
+      ]
+    },
+    {
+      "id": "examples",
+      "path": "/examples.html",
+      "kind": "catalog",
+      "status": "pass",
+      "viewportWidths": [
+        320,
+        390,
+        768,
+        1280
+      ],
+      "alignmentGroups": [],
+      "actions": [
+        {
+          "id": "examples-try",
+          "control": {
+            "role": "link",
+            "name": "Try EDF on your system"
+          },
+          "intent": "Navigate to /start.html",
+          "expectedOutcome": "URL becomes /start.html and the destination's level-one heading is shown",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > examples: examples-try (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > examples: examples-try (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > /examples.html link destinations > examples/examples-try is valid (tests/ui-conformance/conformance.spec.mjs:140)"
+          ]
+        }
+      ],
+      "evidence": [
+        "passed: chromium > conformance.spec.mjs > at 320px > /examples.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 320px > /examples.html renders only declared actions (tests/ui-conformance/conformance.spec.mjs:66)",
+        "passed: chromium > conformance.spec.mjs > at 320px with 200% text > /examples.html reflows without overflow (tests/ui-conformance/conformance.spec.mjs:82)",
+        "passed: chromium > conformance.spec.mjs > at 390px > /examples.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 390px > /examples.html renders only declared actions (tests/ui-conformance/conformance.spec.mjs:66)",
+        "passed: chromium > conformance.spec.mjs > at 390px with 200% text > /examples.html reflows without overflow (tests/ui-conformance/conformance.spec.mjs:82)",
+        "passed: chromium > conformance.spec.mjs > at 768px > /examples.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 768px > /examples.html renders only declared actions (tests/ui-conformance/conformance.spec.mjs:66)",
+        "passed: chromium > conformance.spec.mjs > at 768px with 200% text > /examples.html reflows without overflow (tests/ui-conformance/conformance.spec.mjs:82)",
+        "passed: chromium > conformance.spec.mjs > at 1280px > /examples.html renders only declared actions (tests/ui-conformance/conformance.spec.mjs:66)",
+        "passed: chromium > conformance.spec.mjs > at 1280px > /examples.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 1280px with 200% text > /examples.html reflows without overflow (tests/ui-conformance/conformance.spec.mjs:82)",
+        "passed: chromium > conformance.spec.mjs > /examples.html has exactly one level-one heading (tests/ui-conformance/conformance.spec.mjs:97)",
+        "passed: chromium > conformance.spec.mjs > every declared action on /examples.html is reachable by keyboard (tests/ui-conformance/conformance.spec.mjs:196)"
+      ],
+      "unknownScope": [
+        "Translated and right-to-left text are not exercised (the site ships English only).",
+        "Long labels beyond the shipped content are not injected here; the F# suite in tests/browser injects long URLs, identifiers and labels at 320, 375 and 1280px.",
+        "Browser page zoom is approximated by the contract widths plus a 200% default text size; WebKit and Firefox are not exercised.",
+        "External destinations (github.com) are observed by the URL the browser navigates to, answered locally; their live availability is not checked. blob/main links are checked against files on the tested revision."
+      ]
+    },
+    {
+      "id": "evidence",
+      "path": "/evidence.html",
+      "kind": "catalog",
+      "status": "pass",
+      "viewportWidths": [
+        320,
+        390,
+        768,
+        1280
+      ],
+      "alignmentGroups": [],
+      "actions": [
+        {
+          "id": "evidence-hypotheses",
+          "control": {
+            "role": "link",
+            "name": "Current hypotheses"
+          },
+          "intent": "Open https://github.com/kemiller2002/echelon-diagnostic-framework/blob/main/research/registries/hypothesis-registry.json",
+          "expectedOutcome": "The browser navigates to https://github.com/kemiller2002/echelon-diagnostic-framework/blob/main/research/registries/hypothesis-registry.json, a file that exists in this repository",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > evidence: evidence-hypotheses (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > evidence: evidence-hypotheses (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > /evidence.html link destinations > evidence/evidence-hypotheses is valid (tests/ui-conformance/conformance.spec.mjs:140)"
+          ]
+        },
+        {
+          "id": "evidence-reproducibility",
+          "control": {
+            "role": "link",
+            "name": "Reproducibility"
+          },
+          "intent": "Open https://github.com/kemiller2002/echelon-diagnostic-framework/blob/main/docs/edf/validation/reproducibility-findings.md",
+          "expectedOutcome": "The browser navigates to https://github.com/kemiller2002/echelon-diagnostic-framework/blob/main/docs/edf/validation/reproducibility-findings.md, a file that exists in this repository",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > evidence: evidence-reproducibility (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > evidence: evidence-reproducibility (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > /evidence.html link destinations > evidence/evidence-reproducibility is valid (tests/ui-conformance/conformance.spec.mjs:140)"
+          ]
+        },
+        {
+          "id": "evidence-claim-rules",
+          "control": {
+            "role": "link",
+            "name": "Claim and confidence rules"
+          },
+          "intent": "Open https://github.com/kemiller2002/echelon-diagnostic-framework/blob/main/docs/framework-engineering/claim-and-confidence-policy.md",
+          "expectedOutcome": "The browser navigates to https://github.com/kemiller2002/echelon-diagnostic-framework/blob/main/docs/framework-engineering/claim-and-confidence-policy.md, a file that exists in this repository",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > evidence: evidence-claim-rules (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > evidence: evidence-claim-rules (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > /evidence.html link destinations > evidence/evidence-claim-rules is valid (tests/ui-conformance/conformance.spec.mjs:140)"
+          ]
+        },
+        {
+          "id": "evidence-protocol",
+          "control": {
+            "role": "link",
+            "name": "Validation Protocol v1.2"
+          },
+          "intent": "Open https://github.com/kemiller2002/echelon-diagnostic-framework/blob/main/docs/framework-engineering/validation-protocol-v1.2.md",
+          "expectedOutcome": "The browser navigates to https://github.com/kemiller2002/echelon-diagnostic-framework/blob/main/docs/framework-engineering/validation-protocol-v1.2.md, a file that exists in this repository",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > evidence: evidence-protocol (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > evidence: evidence-protocol (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > /evidence.html link destinations > evidence/evidence-protocol is valid (tests/ui-conformance/conformance.spec.mjs:140)"
+          ]
+        }
+      ],
+      "evidence": [
+        "passed: chromium > conformance.spec.mjs > at 320px > /evidence.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 320px > /evidence.html renders only declared actions (tests/ui-conformance/conformance.spec.mjs:66)",
+        "passed: chromium > conformance.spec.mjs > at 320px with 200% text > /evidence.html reflows without overflow (tests/ui-conformance/conformance.spec.mjs:82)",
+        "passed: chromium > conformance.spec.mjs > at 390px > /evidence.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 390px > /evidence.html renders only declared actions (tests/ui-conformance/conformance.spec.mjs:66)",
+        "passed: chromium > conformance.spec.mjs > at 390px with 200% text > /evidence.html reflows without overflow (tests/ui-conformance/conformance.spec.mjs:82)",
+        "passed: chromium > conformance.spec.mjs > at 768px > /evidence.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 768px > /evidence.html renders only declared actions (tests/ui-conformance/conformance.spec.mjs:66)",
+        "passed: chromium > conformance.spec.mjs > at 768px with 200% text > /evidence.html reflows without overflow (tests/ui-conformance/conformance.spec.mjs:82)",
+        "passed: chromium > conformance.spec.mjs > at 1280px > /evidence.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 1280px > /evidence.html renders only declared actions (tests/ui-conformance/conformance.spec.mjs:66)",
+        "passed: chromium > conformance.spec.mjs > at 1280px with 200% text > /evidence.html reflows without overflow (tests/ui-conformance/conformance.spec.mjs:82)",
+        "passed: chromium > conformance.spec.mjs > /evidence.html has exactly one level-one heading (tests/ui-conformance/conformance.spec.mjs:97)",
+        "passed: chromium > conformance.spec.mjs > every declared action on /evidence.html is reachable by keyboard (tests/ui-conformance/conformance.spec.mjs:196)"
+      ],
+      "unknownScope": [
+        "Translated and right-to-left text are not exercised (the site ships English only).",
+        "Long labels beyond the shipped content are not injected here; the F# suite in tests/browser injects long URLs, identifiers and labels at 320, 375 and 1280px.",
+        "Browser page zoom is approximated by the contract widths plus a 200% default text size; WebKit and Firefox are not exercised.",
+        "External destinations (github.com) are observed by the URL the browser navigates to, answered locally; their live availability is not checked. blob/main links are checked against files on the tested revision."
+      ]
+    },
+    {
+      "id": "start",
+      "path": "/start.html",
+      "kind": "catalog",
+      "status": "pass",
+      "viewportWidths": [
+        320,
+        390,
+        768,
+        1280
+      ],
+      "alignmentGroups": [],
+      "actions": [
+        {
+          "id": "start-worksheet",
+          "control": {
+            "role": "link",
+            "name": "Use the worksheet"
+          },
+          "intent": "Move to #worksheet",
+          "expectedOutcome": "URL hash becomes #worksheet and the target is in view",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > start: start-worksheet (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > start: start-worksheet (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > /start.html link destinations > start/start-worksheet is valid (tests/ui-conformance/conformance.spec.mjs:140)"
+          ]
+        },
+        {
+          "id": "start-template",
+          "control": {
+            "role": "link",
+            "name": "Open the Markdown template"
+          },
+          "intent": "Open https://github.com/kemiller2002/echelon-diagnostic-framework/blob/main/docs/edf/templates/edf-0-quick-card.md",
+          "expectedOutcome": "The browser navigates to https://github.com/kemiller2002/echelon-diagnostic-framework/blob/main/docs/edf/templates/edf-0-quick-card.md, a file that exists in this repository",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > start: start-template (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > start: start-template (tests/ui-conformance/conformance.spec.mjs:174)",
+            "passed: chromium > conformance.spec.mjs > /start.html link destinations > start/start-template is valid (tests/ui-conformance/conformance.spec.mjs:140)"
+          ]
+        }
+      ],
+      "evidence": [
+        "passed: chromium > conformance.spec.mjs > at 320px > /start.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 320px > /start.html renders only declared actions (tests/ui-conformance/conformance.spec.mjs:66)",
+        "passed: chromium > conformance.spec.mjs > at 320px with 200% text > /start.html reflows without overflow (tests/ui-conformance/conformance.spec.mjs:82)",
+        "passed: chromium > conformance.spec.mjs > at 390px > /start.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 390px > /start.html renders only declared actions (tests/ui-conformance/conformance.spec.mjs:66)",
+        "passed: chromium > conformance.spec.mjs > at 390px with 200% text > /start.html reflows without overflow (tests/ui-conformance/conformance.spec.mjs:82)",
+        "passed: chromium > conformance.spec.mjs > at 768px > /start.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 768px > /start.html renders only declared actions (tests/ui-conformance/conformance.spec.mjs:66)",
+        "passed: chromium > conformance.spec.mjs > at 768px with 200% text > /start.html reflows without overflow (tests/ui-conformance/conformance.spec.mjs:82)",
+        "passed: chromium > conformance.spec.mjs > at 1280px > /start.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:55)",
+        "passed: chromium > conformance.spec.mjs > at 1280px > /start.html renders only declared actions (tests/ui-conformance/conformance.spec.mjs:66)",
+        "passed: chromium > conformance.spec.mjs > at 1280px with 200% text > /start.html reflows without overflow (tests/ui-conformance/conformance.spec.mjs:82)",
+        "passed: chromium > conformance.spec.mjs > /start.html has exactly one level-one heading (tests/ui-conformance/conformance.spec.mjs:97)",
+        "passed: chromium > conformance.spec.mjs > every declared action on /start.html is reachable by keyboard (tests/ui-conformance/conformance.spec.mjs:196)"
+      ],
+      "unknownScope": [
+        "Translated and right-to-left text are not exercised (the site ships English only).",
+        "Long labels beyond the shipped content are not injected here; the F# suite in tests/browser injects long URLs, identifiers and labels at 320, 375 and 1280px.",
+        "Browser page zoom is approximated by the contract widths plus a 200% default text size; WebKit and Firefox are not exercised.",
+        "External destinations (github.com) are observed by the URL the browser navigates to, answered locally; their live availability is not checked. blob/main links are checked against files on the tested revision."
+      ]
+    }
+  ],
+  "exceptions": [],
+  "notes": "No known upstream defects. Contract visual-engineering/UI-LAYOUT-INTERACTION@1.0.0 (kemiller2002/visual-engineering@8da8fbc). Helpers: @echelon-foundry/forma-conformance 0.1.0 vendored from kemiller2002/forma@f37be16. Generated by npm run ui:conformance (tests/ui-conformance) against static-site/ with the Forma release pinned in forma.lock; statuses derive only from executed Playwright tests."
+}
